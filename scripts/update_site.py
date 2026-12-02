@@ -230,6 +230,8 @@ else:
     h=h.replace('</head>',style+'</head>')
 ids=re.findall(r'\bid="([^"]+)"',h); assert len(ids)==len(set(ids))
 assert 'ricalcolo della serie e dei grafici è in corso' not in h
+# Keep generated HTML deterministic and free of trailing whitespace.
+h='\n'.join(line.rstrip() for line in h.splitlines()).rstrip()+'\n'
 (ROOT/'index.html').write_text(h)
 # Refresh offline assets whenever the generated page changes, including same-day edits.
 sw=(ROOT/'sw.js').read_text()
