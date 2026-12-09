@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-02",
+  "verified_on": "2026-12-09",
   "polls": [
     {
       "id": "bidimedia-2026-08-24",
@@ -3471,9 +3471,90 @@
       "primary_source": "https://www.sondaggipoliticoelettorali.it/",
       "corroborating_source": "https://www.tuttiisondaggi.it/istituto/istituto-piepoli",
       "note": "Rilevazione Piepoli del 1° dicembre, documentata nel registro e da due archivi indipendenti. Cinquecento interviste miste CATI/CAWI nella giornata del 1° dicembre; il metodo è indicato come non ricontrollato nella scheda tecnica. Affluenza e non risposta non risultano pubblicate e restano mancanti."
+    },
+    {
+      "id": "emg-2026-12-02",
+      "institute": "emg",
+      "published": "2026-12-02",
+      "values": {"fdi": 26.4, "pd": 20.3, "m5s": 12.3, "fi": 7.7, "lega": 6.8, "fn": 5.7, "avs": 5.3, "azione": 3.0, "iv": 2.8, "europa": 1.2, "nm": 1.8},
+      "comparable": true,
+      "source": "https://sondaggibidimedia.com/sondaggio-emg-2-dicembre-2026/",
+      "source_kind": "tavola EMG Different per TG3 e dati del registro ufficiale",
+      "fieldwork": ["2026-11-30", "2026-12-01"],
+      "method": "panel telematico",
+      "sample": 1000,
+      "turnout": {"label": "Affluenza stimata", "value": 62.0},
+      "extra_values": {"Partito Liberaldemocratico": 1.4, "Sud Chiama Nord": 1.2, "Altri centrosinistra": 1.2, "UDC": 0.7, "Ora!": 0.4, "Altra lista": 1.8},
+      "primary_source": "https://www.sondaggipoliticoelettorali.it/",
+      "corroborating_source": "https://www.pollingforecast.com/it/polls/1001714?lang=it",
+      "note": "EMG Different per TG3 diffuso il 2 dicembre. Mille interviste su panel telematico il 30 novembre e 1° dicembre, campione rappresentativo per quote; margine dichiarato ±3,1%, 5.389 contatti e 19% di rispondenti. L'affluenza è conservata con l'etichetta pubblicata."
+    },
+    {
+      "id": "lab21-2026-12-02-riformista",
+      "institute": "lab21",
+      "published": "2026-12-02",
+      "values": {"fdi": 28.1, "pd": 19.7, "m5s": 13.4, "fi": 6.4, "lega": 6.0, "fn": 6.5, "avs": 6.0, "azione": 4.2, "iv": 2.4, "europa": 1.2, "nm": 1.1},
+      "comparable": true,
+      "source": "https://www.ilriformista.it/sondaggi-il-pd-di-schlein-scende-sotto-il-20-terzo-calo-consecutivo-al-nazareno-cresce-la-sfiducia-verso-la-segretaria-540825/",
+      "source_kind": "committente Il Riformista: Lab21",
+      "fieldwork": ["2026-11-25", "2026-12-01"],
+      "method": "CATI/CAMI/CAWI",
+      "sample": 1011,
+      "turnout": {"label": "Affluenza stimata", "value": 59.3},
+      "nonresponse": {"label": "Indecisi tra chi dichiara che andrebbe a votare", "value": 28.6},
+      "extra_values": {"Sud Chiama Nord": 1.5, "Progetto Civico": 1.4, "Partito Liberaldemocratico": 1.1, "Altri": 1.0},
+      "corroborating_source": "https://sondaggibidimedia.com/sondaggio-lab21-2-dicembre-2026/",
+      "note": "Politicometro Lab21 pubblicato dal committente Il Riformista il 2 dicembre. Le 1.011 interviste miste sono state raccolte dal 25 novembre al 1° dicembre su 5.107 contatti; margine dichiarato ±3 punti. L'astensione dichiarata (27,0%) e le schede bianche/nulle (1,7%) restano distinte dall'affluenza e dagli indecisi."
+    },
+    {
+      "id": "quorum-2026-12-02",
+      "institute": "quorum",
+      "published": "2026-12-02",
+      "values": {"fdi": 27.4, "pd": 20.7, "m5s": 13.4, "fi": 7.1, "fn": 6.2, "avs": 6.3, "lega": 4.7, "azione": 3.6, "iv": 2.4, "europa": 1.3},
+      "comparable": true,
+      "source": "https://tg24.sky.it/politica/2026/12/02/sondaggio-primarie-centrosinistra-schlein-conte",
+      "source_kind": "committente Sky TG24: Quorum–YouTrend",
+      "fieldwork": ["2026-11-27", "2026-11-30"],
+      "method": "CAWI",
+      "sample": 1610,
+      "nonresponse": {"label": "Indecisi e astenuti", "value": 35.7},
+      "extra_values": {"Altri centrodestra": 1.5, "Ora!": 1.2, "Altri centrosinistra": 1.1, "Altri": 3.1},
+      "corroborating_source": "https://www.pollingforecast.com/it/polls?lang=it&tab=trend",
+      "note": "Quorum–YouTrend per Sky TG24 diffuso il 2 dicembre. 1.610 interviste CAWI dal 27 al 30 novembre, campione per quote rappresentativo della popolazione maggiorenne; margine dichiarato ±2,4% al 95%. Noi Moderati non è pubblicato separatamente e non viene recuperato dalla scheda precedente. La categoria congiunta indecisi e astenuti resta indivisa."
+    },
+    {
+      "id": "termometro-2026-12-04",
+      "institute": "termometro",
+      "published": "2026-12-04",
+      "values": {"fdi": 27.7, "pd": 19.9, "m5s": 12.3, "fi": 7.3, "avs": 5.8, "lega": 5.6, "fn": 5.6, "azione": 2.8, "iv": 2.3, "europa": 1.4, "nm": 1.0},
+      "comparable": true,
+      "source": "https://sondagio.com/it-it/sondaggi/termometro-politico/",
+      "source_kind": "archivio della rilevazione Termometro Politico",
+      "fieldwork": ["2026-12-02", "2026-12-04"],
+      "method": "CAWI",
+      "sample": 4000,
+      "extra_values": {"Altri": 8.3},
+      "corroborating_source": "https://www.tuttiisondaggi.it/istituto/termometro-politico",
+      "note": "Rilevazione Termometro Politico diffusa il 4 dicembre, con 4.000 interviste CAWI dal 2 al 4 dicembre. Valori, periodo e campione sono confermati da due archivi indipendenti; la pagina primaria non era indicizzata al controllo. Non risposta e margine d'errore restano mancanti."
+    },
+    {
+      "id": "swg-2026-12-07",
+      "institute": "swg",
+      "published": "2026-12-07",
+      "values": {"fdi": 28.4, "pd": 20.1, "m5s": 13.1, "fi": 7.0, "fn": 5.9, "avs": 6.2, "lega": 5.8, "azione": 3.3, "iv": 2.2, "europa": 1.4, "nm": 1.2},
+      "comparable": true,
+      "source": "https://tg.la7.it/sondaggi/sondaggio-politico-7-dicembre-voto-07-12-2026-267023",
+      "source_kind": "committente TG La7: SWG",
+      "fieldwork": ["2026-12-02", "2026-12-07"],
+      "method": "CATI/CAMI/CAWI",
+      "sample": 1200,
+      "nonresponse": {"label": "Non si esprime", "value": 28.0},
+      "extra_values": {"Sud Chiama Nord": 1.0, "Altri": 4.4},
+      "corroborating_source": "https://www.pollingforecast.com/it/polls?lang=it&tab=trend",
+      "note": "Rilevazione SWG diffusa dal committente TG La7 il 7 dicembre, con 1.200 interviste miste CATI/CAMI/CAWI dal 2 al 7 dicembre. La quota «non si esprime» è conservata con l'etichetta originale e non viene interpretata come astensione."
     }
   ],
-  "verification_note": "Controllo del 2 dicembre 2026: inserite nove rilevazioni nazionali comparabili diffuse dal 25 novembre al 1° dicembre da Lab21, Quorum–YouTrend, Piepoli, Eumetra, Termometro Politico, Ipsos, SWG e Only Numbers, oltre ai due scenari condizionati Noto del 26 novembre pubblicati fuori media. Le uscite sono ordinate per prima diffusione, non per data di ritrovamento; Only Numbers e Realpolitik restano un unico istituto. La rilevazione Only Numbers attribuita al 26 novembre non viene aggiunta perché la diffusione del 1° dicembre indica come confronto ufficiale ancora l'11 novembre e non è stata trovata una fonte originaria coerente. La segnalazione Only Numbers del 24 settembre resta priva di valori verificabili alla fonte e non viene inventata. Le schede parziali contribuiscono soltanto ai partiti pubblicati; ripubblicazioni e depositi successivi non cambiano la prima data. Campi non verificabili restano mancanti e le categorie congiunte di astenuti e indecisi non vengono scomposte. Medie e grafici avanzano al 1° dicembre con l'ultima rilevazione per istituto e i pesi temporali v1."
+  "verification_note": "Controllo del 9 dicembre 2026: inserite cinque rilevazioni nazionali comparabili diffuse dal 2 al 7 dicembre da EMG Different, Lab21, Quorum–YouTrend, Termometro Politico e SWG. Le uscite sono ordinate per prima diffusione, non per data di ritrovamento; Only Numbers e Realpolitik restano un unico istituto. La segnalazione Only Numbers del 24 settembre resta priva di valori verificabili alla fonte e non viene inventata. Le schede parziali contribuiscono soltanto ai partiti pubblicati: in particolare Quorum–YouTrend non pubblica Noi Moderati separatamente e il valore non viene recuperato dalla scheda precedente. Ripubblicazioni e depositi successivi non cambiano la prima data. Campi non verificabili restano mancanti e le categorie congiunte di astenuti e indecisi non vengono scomposte. Medie e grafici avanzano al 7 dicembre con l'ultima rilevazione per istituto e i pesi temporali v1."
 }
 
 
