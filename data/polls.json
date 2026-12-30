@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-23",
+  "verified_on": "2026-12-30",
   "polls": [
     {
       "id": "bidimedia-2026-08-24",
@@ -3750,7 +3750,7 @@
       "id": "emg-2026-12-16",
       "institute": "emg",
       "published": "2026-12-16",
-      "values": {"fdi": 26.7, "pd": 20.2, "m5s": 12.2, "fi": 7.8, "lega": 6.6, "fn": 5.7, "avs": 5.2, "azione": 3.0, "iv": 2.8, "nm": 1.8, "europa": 1.4},
+      "values": {"fdi": 26.7, "pd": 20.2, "m5s": 12.2, "fi": 7.8, "lega": 6.6, "fn": 6.0, "avs": 5.2, "azione": 3.0, "iv": 2.8, "nm": 1.8, "europa": 1.4},
       "comparable": true,
       "source": "https://sondagio.com/it-it/sondaggi/emg/",
       "source_kind": "archivio della rilevazione EMG Different",
@@ -3759,7 +3759,7 @@
       "sample": 1000,
       "extra_values": {"Partito Liberaldemocratico": 1.4, "Sud Chiama Nord": 1.3, "Altri": 3.9},
       "corroborating_source": "https://politpro.eu/it/italia/sondaggi-elettorali/emg-2026-12-15/elezioni-parlamentari",
-      "note": "Rilevazione EMG Different diffusa il 16 dicembre, con 1.000 interviste CATI/CAMI il 14 e 15 dicembre. Non risposta e margine d'errore non risultano disponibili nei materiali accessibili e restano mancanti."
+      "note": "Correzione verificata il 30 dicembre sulla scheda EMG per Tg3: la nota depositata nel registro e la pubblicazione BiDiMedia riportano Futuro Nazionale al 6,0% (non 5,7%). Rilevazione diffusa il 16 dicembre, con 1.000 interviste online su panel il 14 e 15 dicembre; margine ±3,1%. Non risposta resta mancante."
     },
     {
       "id": "noto-2026-12-16-schlein",
@@ -3888,9 +3888,54 @@
       "extra_values": {"Altri": 7.4},
       "corroborating_source": "https://www.pollingforecast.com/it/polls/1001859?lang=it",
       "note": "Barometro Politico Demopolis pubblicato il 22 dicembre. Duemila interviste raccolte il 17 e 18 dicembre; la tecnica CATI/CAWI è indicata dall'archivio come non ricontrollata. +Europa e Noi Moderati non sono pubblicati separatamente e non vengono imputati."
+    },
+    {
+      "id": "quorum-2026-12-23",
+      "institute": "quorum",
+      "published": "2026-12-23",
+      "values": {"fdi": 27.4, "pd": 19.9, "m5s": 13.7, "avs": 6.8, "fi": 6.8, "fn": 5.8, "lega": 5.3, "azione": 3.2, "iv": 2.6},
+      "comparable": true,
+      "source": "https://tg24.sky.it/politica/2026/12/23/sondaggio-youtrend-armi-ucraina-italiani",
+      "source_kind": "committente Sky TG24: Quorum–YouTrend",
+      "fieldwork": ["2026-12-19", "2026-12-21"],
+      "method": "CAWI",
+      "sample": 1610,
+      "nonresponse": {"label": "Non si esprime", "value": 3.0},
+      "extra_values": {"Ora!": 1.3, "Altri": 3.6},
+      "note": "Quorum–YouTrend per Sky TG24 diffuso il 23 dicembre. 1.610 interviste CAWI dal 19 al 21 dicembre, campione rappresentativo per quote; margine ±2,4% al 95%. +Europa e Noi Moderati non sono pubblicati separatamente e non vengono recuperati dalla scheda precedente."
+    },
+    {
+      "id": "termometro-2026-12-24",
+      "institute": "termometro",
+      "published": "2026-12-24",
+      "values": {"fdi": 27.8, "pd": 20.0, "m5s": 12.4, "fi": 7.0, "avs": 6.1, "fn": 5.5, "lega": 5.4, "azione": 3.0, "iv": 2.3, "europa": 1.5, "nm": 1.2},
+      "comparable": true,
+      "source": "https://www.termometropolitico.it/90125_sondaggi-politici-tp-24-12-2026.html",
+      "source_kind": "fonte primaria Termometro Politico",
+      "fieldwork": ["2026-12-22", "2026-12-24"],
+      "method": "CAWI",
+      "sample": 3900,
+      "extra_values": {"Italia Domani": 1.0, "Rifondazione Comunista": 0.9, "Altri centrodestra": 1.8, "Altri centrosinistra": 1.6, "Altri centro": 0.7, "Altri": 1.8},
+      "corroborating_source": "https://politpro.eu/it/italia/sondaggi-elettorali/termometro-politico-2026-12-24/elezioni-parlamentari",
+      "note": "Rilevazione Termometro Politico pubblicata il 24 dicembre, con 3.900 interviste CAWI dal 22 al 24 dicembre. Non risposta e margine d'errore restano mancanti."
+    },
+    {
+      "id": "piave-2026-12-27-delphi",
+      "institute": "piave",
+      "published": "2026-12-27",
+      "values": {"fdi": 26.7, "pd": 19.8, "m5s": 14.1, "fi": 7.5, "fn": 6.8, "avs": 5.9, "lega": 5.5, "azione": 2.9, "iv": 2.4, "europa": 1.5, "nm": 1.2},
+      "comparable": true,
+      "source": "https://sondaggibidimedia.com/sondaggio-sigma-piave-18-dicembre-2026/",
+      "source_kind": "Sigma Consulting / Osservatorio Delphi per Piave, prima pubblicazione accessibile",
+      "fieldwork": ["2026-12-18", "2026-12-18"],
+      "method": null,
+      "sample": 800,
+      "extra_values": {"Altri": 5.7},
+      "corroborating_source": "https://sondagio.com/it-it/sondaggi/sigma-piave/",
+      "note": "Dati Osservatorio Delphi per Piave, rilevazione del 18 dicembre, pubblicati il 27 dicembre. Il campione di 800 casi è riportato dagli archivi; tecnica di intervista e margine non risultano verificabili nei materiali accessibili e restano mancanti."
     }
   ],
-  "verification_note": "Controllo del 23 dicembre 2026: inserite dieci nuove rilevazioni nazionali comparabili diffuse dal 16 al 22 dicembre (Ixè, Quorum–YouTrend, Piepoli, Lab21, EMG, IZI, Termometro Politico, Ipsos, SWG e Demopolis) e tre scenari condizionati Noto del 16 dicembre, mantenuti fuori media. Le uscite sono ordinate per prima diffusione; le date delle interviste restano separate. Campi non verificabili restano mancanti, le schede parziali contribuiscono soltanto ai partiti pubblicati e le categorie congiunte di astenuti e indecisi non vengono scomposte. La segnalazione Only Numbers del 24 settembre resta priva di valori verificabili alla fonte e non viene inventata. Medie e grafici avanzano al 22 dicembre con ultima rilevazione per istituto nei 42 giorni e pesi temporali v1."
+  "verification_note": "Controllo del 30 dicembre 2026: aggiunte tre nuove rilevazioni nazionali comparabili diffuse dal 23 al 27 dicembre (Quorum–YouTrend del 23, Termometro Politico del 24 e Sigma/Piave pubblicato il 27 per una rilevazione del 18 dicembre). Corretta inoltre la scheda EMG del 16 dicembre: la nota depositata e la pubblicazione successiva riportano Futuro Nazionale al 6,0%, non 5,7%. Le date delle interviste restano separate dalla pubblicazione; campi non verificabili restano mancanti e le schede parziali contribuiscono soltanto ai partiti pubblicati. Medie e grafici avanzano al 27 dicembre con ultima rilevazione per istituto nei 42 giorni e pesi temporali v1."
 }
 
 
